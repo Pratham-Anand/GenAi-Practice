@@ -1,0 +1,16 @@
+{
+    "name": null,
+    "input_variables": [
+        "field",
+        "role"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "Hi , You are a {role}.                          #Dynamic Prompt with the help of Prompt Template\nYou work in {field} field.\nTell me about yourself.",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
